@@ -1,0 +1,172 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+   background-color: black;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   width: 100vw;
+   height: 100vh;
+   
+}
+
+img{
+    width: 100%;
+    height: 100%;
+}
+
+section {
+    background-color: hsl(0, 0%, 12%);
+    height: auto;
+    border-radius: 15px;
+    width: 30%;
+    font-family: "Inter", sans-serif; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    gap: 20px;
+}
+.jessy {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+
+}
+
+.randy {
+     color: hsl(0, 0%, 100%);
+     font-family: "Inter", sans-serif;
+     font-size: 30px;
+     font-weight: 500;
+     /* padding-top: 20px; */
+     text-align: center;
+     /* width: 100%; */
+}
+
+.united {
+  color: hsl(75, 94%, 57%);
+  font-size: 17px;
+  font-weight: 600;
+  
+}
+
+.avid {
+    color: white;
+
+    font-size: 18px;
+}
+/* .buttons { 
+    border: none;
+    display: flex;
+    flex-direction: column;
+     padding-top: 20px; */
+
+.github {
+    
+    border: none;
+    background-color: hsl(0, 0%, 22%);
+    color: white;
+    width: 350px; 
+    height: 42px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.github:hover{
+    background-color: hsl(75, 94%, 57%); 
+    color:black;
+}
+
+.mentor {
+
+    border: none;
+    background-color: hsl(0, 0%, 22%);
+    color: white;
+    width: 350px; 
+    height: 42px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.mentor:hover{
+    background-color: hsl(75, 94%, 57%); 
+    color:black;
+}
+
+.linked {
+    
+    border: none;
+    background-color: hsl(0, 0%, 22%);
+    color: white;
+    width: 350px; 
+    height: 42px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.linked:hover{
+    background-color: hsl(75, 94%, 57%); 
+    color:black;
+}
+
+.twitter {
+    
+    border: none;
+    background-color: hsl(0, 0%, 22%);
+    color: white;
+    width: 350px; 
+    height: 42px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.twitter:hover{
+    background-color: hsl(75, 94%, 57%); 
+    color:black;
+}
+
+.insta {
+    
+    border: none;
+    background-color: hsl(0, 0%, 22%);
+    color: white;
+    width: 350px; 
+    height: 42px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.insta:hover{
+    background-color: hsl(75, 94%, 57%); 
+    color:black; 
+}
+
+.all-the-buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+
+
+
+
+
+
